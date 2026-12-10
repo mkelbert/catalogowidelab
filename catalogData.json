@@ -2,10 +2,8 @@
   {
     "id": 2,
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/2.jpg",
-    "title": "Robô de Baixa Financeira Automáticao",
-    "tags": [
-      "Administrativo e RH"
-    ],
+    "title": "Robô de Baixa Financeira Automática",
+    "tags": ["Administrativo e RH"],
     "product": "Automação",
     "icon": "account_balance",
     "images": [
@@ -22,17 +20,15 @@
       "Robô faz a baixa, você só confere exceções",
       "Lançamentos manuais de extrato",
       "Elimina erro humano na conciliação",
-      "Funciona 24h, inclusive feriado"
+      "Funciona 24h, inclusive feriados"
     ],
     "scope": "Robô que faz baixa financeira automática no seu ERP.",
-    "scopeProposal": "Conecta no banco, lê extratos, aplica suas regras, baixa no Consistem. 4 horas por dia devolvidas pro seu time."
+    "scopeProposal": "Conecta no banco, lê extratos, aplica suas regras, dá baixa no Consistem. 4 horas por dia devolvidas para o seu time."
   },
   {
     "id": 9,
     "title": "Portal de Gestão de Assistência Técnica",
-    "tags": [
-      "Logística e Operação"
-    ],
+    "tags": ["Logística e Operação"],
     "product": "Portal",
     "icon": "mobile_wrench",
     "images": [
@@ -46,22 +42,19 @@
     "pains": [
       "Técnico registra tudo no celular, na hora",
       "Gestor vê status em tempo real",
-      "Acabou lançamento manual no ERP"
+      "Fim do lançamento manual no ERP"
     ],
     "scope": "Portal + App para rastrear 100% dos atendimentos técnicos.",
-    "scopeProposal": "Abre chamado, técnico recebe no app, registra fotos e horas, cliente assina digital. Integra automático com ASTEC do Consistem.",
+    "scopeProposal": "Abre chamado, técnico recebe no app, registra fotos e horas, cliente assina digitalmente. Integra automático com ASTEC do Consistem.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/9.jpg"
   },
   {
     "id": 27,
     "title": "Prateleira Infinita para Vendedores",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "APP",
     "icon": "storefront",
     "images": [
-      "https://www.widelab.com.br/wp-content/uploads/2025/12/Catalogo26_02.png.png",
       "https://www.widelab.com.br/wp-content/uploads/2025/12/Catalogo26_00.png",
       "https://www.widelab.com.br/wp-content/uploads/2025/12/Catalogo26_02.png.png",
       "https://www.widelab.com.br/wp-content/uploads/2025/12/Catalogo26_03.png.png",
@@ -70,20 +63,18 @@
     "videoUrl": "",
     "prototype": "",
     "pains": [
-      "Vendedor monta carrinho e manda link pro cliente",
+      "Vendedor monta carrinho e manda link para o cliente",
       "Venda atribuída ao vendedor",
       "Cliente compra sem ir na loja"
     ],
     "scope": "Prateleira infinita: seu vendedor vendendo fora da loja.",
-    "scopeProposal": "Vendedor seleciona produtos, gera link, manda no WhatsApp. Cliente finaliza, comissão vai pro vendedor. +30% de alcance.",
+    "scopeProposal": "Vendedor seleciona produtos, gera link, manda no WhatsApp. Cliente finaliza, comissão vai para o vendedor. +30% de alcance.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/27.jpg"
   },
   {
     "id": 10,
     "title": "App de Catálogo Digital com IA",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "APP",
     "icon": "menu_book",
     "images": [
@@ -97,7 +88,7 @@
     "videoUrl": "https://youtube.com/shorts/dPH6plE1QSY?feature=share",
     "pains": [
       "Cliente encontra produto apontando a câmera",
-      "Sempre atualizado, sem PDF desatualizado rodando",
+      "Sempre atualizado, sem PDF antigo circulando",
       "IA busca por semelhança visual"
     ],
     "scope": "App que coloca seu catálogo completo no bolso do cliente.",
@@ -107,9 +98,7 @@
   {
     "id": 8,
     "title": "Portal de Entrega Rápida",
-    "tags": [
-      "Logística e Operação"
-    ],
+    "tags": ["Logística e Operação"],
     "product": "Portal",
     "icon": "moped_package",
     "images": [
@@ -130,15 +119,13 @@
       "Você gerencia tudo num painel só"
     ],
     "scope": "Portal para você oferecer entrega rápida em seu negócio.",
-    "scopeProposal": "Cria entrega, define rota, entregador recebe no app. Cliente acompanha. Integrado com EnvieBOX - Jaraguá do Sul/SC e região.",
+    "scopeProposal": "Cria entrega, define rota, entregador recebe no app. Cliente acompanha. Integrado com EnvieBOX — Jaraguá do Sul/SC e região.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/8.jpg"
   },
   {
     "id": 1,
     "title": "Robô de Entrada de Notas Fiscais",
-    "tags": [
-      "Administrativo e RH"
-    ],
+    "tags": ["Administrativo e RH"],
     "product": "Automação",
     "icon": "receipt_long",
     "images": [
@@ -149,19 +136,17 @@
     "prototype": "",
     "pains": [
       "Robô lê, confere e lança a nota sozinho",
-      "Zero erro de digitação ou imposto errado",
+      "Zero erro de digitação ou de cálculo de imposto",
       "Funciona 24h, escala sem contratar"
     ],
     "scope": "Robô que lança notas fiscais automaticamente no seu ERP.",
-    "scopeProposal": "XML chega, robô lê, valida impostos, preenche campos e lança no Consistem. Entradas, retornos, terceiros. Você só aprova exceções.",
+    "scopeProposal": "O XML chega, robô lê, valida impostos, preenche campos e lança no Consistem. Entradas, retornos, terceiros. Você só aprova exceções.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/1.jpg"
   },
   {
     "id": 26,
     "title": "Portal de Gestão de Facções",
-    "tags": [
-      "Logística e Operação"
-    ],
+    "tags": ["Logística e Operação"],
     "product": "APP",
     "icon": "factory",
     "images": [
@@ -175,18 +160,16 @@
     "pains": [
       "Facção atualiza status direto no portal",
       "Você vê todas as fases em tempo real",
-      "Zero ligações pra cobrar status"
+      "Zero ligações para cobrar status"
     ],
-    "scope": "A gestão das suas facções, integrado ao seu ERP.",
+    "scope": "A gestão das suas facções, integrada ao seu ERP.",
     "scopeProposal": "Você cria ordens, facção movimenta os cards pelo celular. Comunicação centralizada, sem WhatsApp perdido.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/26.jpg"
   },
   {
     "id": 13,
     "title": "App de E-commerce Próprio",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "Portal",
     "icon": "shopping_bag",
     "images": [
@@ -203,16 +186,14 @@
       "Push notification direto, sem algoritmo",
       "Live Shop integrado"
     ],
-    "scope": "Seu ecommerce em app próprio, além dos marketplaces.",
-    "scopeProposal": "Integra com sua plataforma atual. Banners, catálogo, favoritos, carrinho e checkout. Pedido cai no mesmo lugar.",
+    "scope": "Seu e-commerce em app próprio, além dos marketplaces.",
+    "scopeProposal": "Integra-se à sua plataforma atual. Banners, catálogo, favoritos, carrinho e checkout. Pedido cai no mesmo lugar.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/13.jpg"
   },
   {
     "id": 19,
-    "title": "App do Motoristas",
-    "tags": [
-      "Logística e Operação"
-    ],
+    "title": "App dos Motoristas",
+    "tags": ["Logística e Operação"],
     "product": "APP",
     "icon": "local_shipping",
     "images": [
@@ -235,9 +216,7 @@
   {
     "id": 7,
     "title": "Gestão de Treinamentos",
-    "tags": [
-      "Administrativo e RH"
-    ],
+    "tags": ["Administrativo e RH"],
     "product": "Portal",
     "icon": "school",
     "images": [
@@ -250,20 +229,18 @@
     ],
     "videoUrl": "",
     "pains": [
-      "Treina uma vez, replica pra sempre",
+      "Treina uma vez, replica para sempre",
       "Prova e certificado automático",
       "Sabe quem fez e quem não fez"
     ],
     "scope": "Sua universidade corporativa própria.",
-    "scopeProposal": "Monta trilhas com vídeo, texto, quiz. Colaborador acessa, completa, ganha certificado. Ideal pra alta rotatividade ou rede de franquias.",
+    "scopeProposal": "Monta trilhas com vídeo, texto e quiz. Colaborador acessa, completa, ganha certificado. Ideal para empresas com alta rotatividade ou redes de franquias.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/7.jpg"
   },
   {
     "id": 25,
     "title": "Remarcação de Preço sem Erro",
-    "tags": [
-      "Varejo e Loja"
-    ],
+    "tags": ["Varejo e Loja"],
     "product": "APP",
     "icon": "price_change",
     "images": [
@@ -280,15 +257,13 @@
       "Controle do que foi remarcado"
     ],
     "scope": "App mobile para remarcação de preços no varejo.",
-    "scopeProposal": "Sistema manda lista, funcionário vai na gôndola, confere e imprime na hora com impressora Bluetooth. Zero etiqueta com preço errado.",
+    "scopeProposal": "Sistema manda lista, funcionário vai à gôndola, confere e imprime na hora com impressora Bluetooth. Zero etiqueta com preço errado.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/25.jpg"
   },
   {
     "id": 20,
     "title": "Controle de Vitrines",
-    "tags": [
-      "Varejo e Loja"
-    ],
+    "tags": ["Varejo e Loja"],
     "product": "APP",
     "icon": "store",
     "images": [
@@ -302,7 +277,7 @@
     "prototype": "",
     "pains": [
       "Define campanha, loja executa e registra",
-      "Histórico visual de todas vitrines",
+      "Histórico visual de todas as vitrines",
       "IA analisa e sugere melhorias"
     ],
     "scope": "Gestão centralizada de vitrines para redes e franquias.",
@@ -311,10 +286,8 @@
   },
   {
     "id": 14,
-    "title": "Portal de Venda de Passagens & Ingressos",
-    "tags": [
-      "Varejo e Loja"
-    ],
+    "title": "Portal de Venda de Passagens e Ingressos",
+    "tags": ["Varejo e Loja"],
     "product": "Portal",
     "icon": "confirmation_number",
     "images": [
@@ -338,10 +311,8 @@
   },
   {
     "id": 24,
-    "title": "App de Recrutamento & Seleção",
-    "tags": [
-      "Administrativo e RH"
-    ],
+    "title": "App de Recrutamento e Seleção",
+    "tags": ["Administrativo e RH"],
     "product": "APP",
     "icon": "person_search",
     "images": [
@@ -364,9 +335,7 @@
   {
     "id": 18,
     "title": "Acompanhamento de Produção e Inspeção",
-    "tags": [
-      "Logística e Operação"
-    ],
+    "tags": ["Logística e Operação"],
     "product": "APP",
     "icon": "fact_check",
     "images": [
@@ -388,10 +357,8 @@
   },
   {
     "id": 17,
-    "title": "CRM de Loja & Fila de Vendedores",
-    "tags": [
-      "Varejo e Loja"
-    ],
+    "title": "CRM de Loja e Fila de Vendedores",
+    "tags": ["Varejo e Loja"],
     "product": "APP",
     "icon": "insights",
     "images": [
@@ -413,9 +380,7 @@
   {
     "id": 15,
     "title": "Agente de WhatsApp",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "Automação",
     "icon": "whatshot",
     "images": [
@@ -427,7 +392,7 @@
       "Cliente consulta nota, boleto, status sozinho",
       "Chatbot com IA responde 24h",
       "Integra com ERP, estoque, pedido, faturamento...",
-      "Agentes ativos de whatsapp"
+      "Agentes ativos de WhatsApp"
     ],
     "scope": "WhatsApp que consulta, responde e executa no seu ERP.",
     "scopeProposal": "Monta fluxos com menu de opções ou IA conversacional. Cliente pergunta, bot responde com dado real do sistema. Representante consulta estoque, motorista envia canhoto. Tudo automático.",
@@ -436,9 +401,7 @@
   {
     "id": 6,
     "title": "Robô de Alteração de Imagens",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "Automação",
     "icon": "copyright",
     "images": [
@@ -448,7 +411,7 @@
     "videoUrl": "",
     "prototype": "",
     "scope": "Sobe as imagens, posiciona a marca, ajusta opacidade. Clica e baixa todas prontas.",
-    "scopeProposal": "Funciona no navegador, sem instalar nada",
+    "scopeProposal": "Funciona no navegador, sem instalar nada.",
     "pains": [
       "Aplica sua marca em centenas de fotos de uma vez",
       "Protege seus produtos de cópia pela concorrência",
@@ -459,9 +422,7 @@
   {
     "id": 28,
     "title": "Robô de Disparo de WhatsApp IA",
-    "tags": [
-      "Vendas e Marketing"
-    ],
+    "tags": ["Vendas e Marketing"],
     "product": "Automação",
     "icon": "send",
     "images": [
@@ -472,7 +433,7 @@
     "prototype": "",
     "pains": [
       "Dispara WhatsApp em massa direto da planilha",
-      "Número inválido? E-mail vai automático",
+      "Número inválido? O e-mail vai automaticamente",
       "Personaliza mensagem por contato"
     ],
     "scope": "Automação que dispara WhatsApp e faz fallback para e-mail.",
@@ -481,10 +442,8 @@
   },
   {
     "id": 29,
-    "title": "Cronify - Portal de Robôs",
-    "tags": [
-      "Administrativo e RH"
-    ],
+    "title": "Cronify — Portal de Robôs",
+    "tags": ["Administrativo e RH"],
     "product": "Orquestrador RPA",
     "icon": "dashboard",
     "images": [
@@ -500,7 +459,7 @@
       "Dificuldade de visualizar histórico, agendamentos e eventuais falhas",
       "Incapacidade de mensurar a economia real (em R$) gerada pela operação automatizada"
     ],
-    "scope": "Portal web que atua como o 'Centro de Comando' e orquestrador para agendamento, execução e histórico de robôs RPA.",
+    "scope": "Portal web que atua como o \"Centro de Comando\" e orquestrador para agendamento, execução e histórico de robôs RPA.",
     "scopeProposal": "O Cronify funciona como o relógio de precisão da sua operação. Através de um portal web unificado, você consegue visualizar a execução de todos os robôs, acompanhar o histórico de tarefas e gerenciar os agendamentos de forma impecável. Mais do que controle, a plataforma entrega a prova visual do ROI, mostrando claramente a economia de dinheiro e tempo gerada pelas automações da Widelab.",
     "coverImage": "https://nsjuliilyvlacgkguoll.supabase.co/storage/v1/object/public/product-covers/29.jpg"
   },
